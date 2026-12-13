@@ -5,7 +5,7 @@
    Hors ligne, toute ouverture de page (même avec des paramètres dans l'adresse)
    retombe sur la copie locale de l'atlas : l'application reste utilisable sur
    le terrain, sans réseau. */
-var CACHE = 'eclipses-v3.0.1';
+var CACHE = 'eclipses-v3.1';
 var FICHIERS = ['./', './index.html', './manifest.webmanifest',
                 './icon-192.png', './icon-512.png', './icon-maskable-512.png',
                 './confidentialite.html',

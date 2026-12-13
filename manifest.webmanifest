@@ -1,7 +1,7 @@
 {
   "name": "Sur la trace des éclipses",
   "short_name": "Éclipses",
-  "description": "Atlas interactif des bandes de totalité des éclipses solaires, de l'an 1000 à l'an 3000. CGExcel.",
+  "description": "Atlas interactif des bandes de totalité des éclipses solaires, de 1000 av. J.-C. à l'an 3000. CGExcel.",
   "id": "/eclipse/",
   "lang": "fr",
   "start_url": "./",
