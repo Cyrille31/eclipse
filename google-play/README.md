@@ -56,13 +56,14 @@ Voir `../PUBLICATION.md`, §8 à §10.
 
 **Description courte** (80 caractères max.)
 
-> Atlas des bandes de totalité des éclipses solaires, de l'an 1000 à l'an 3000.
+> Bandes de totalité des éclipses solaires, de 1000 av. J.-C. à l'an 3000.
 
 **Description complète** (4 000 caractères max.)
 
 > Sur la trace des éclipses est un atlas interactif de toutes les bandes de totalité des
-> éclipses solaires (totales et hybrides) qui ont balayé ou balaieront la Terre entre l'an 1000
-> et l'an 3000.
+> éclipses solaires (totales et hybrides) qui ont balayé ou balaieront la Terre entre l'an
+> 1000 av. J.-C. et l'an 3000 : quatre millénaires, de l'éclipse de Thalès à celles de nos
+> arrière-petits-enfants.
 >
 > Chaque bande de totalité est tracée à sa largeur réelle. Là où l'ombre de la Lune est passée
 > plusieurs fois, les encres se superposent : on voit d'un coup d'œil les régions du monde les
@@ -113,12 +114,13 @@ les mêmes.
 
 **Short description**
 
-> Atlas of total solar eclipse paths from the year 1000 to the year 3000.
+> Paths of total solar eclipses from 1000 BC to the year 3000.
 
 **Full description**
 
 > On the Trail of Eclipses is an interactive atlas of every path of totality of solar eclipses
-> (total and hybrid) that has swept or will sweep across the Earth between the years 1000 and 3000.
+> (total and hybrid) that has swept or will sweep across the Earth between 1000 BC and the year 3000:
+> four millennia, from the eclipse of Thales to those of our great-grandchildren.
 >
 > Each path is drawn at its true width. Where the Moon's shadow has passed several times, the inks
 > overlap: you can see at a glance which regions of the world are most often plunged into night
